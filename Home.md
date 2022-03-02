@@ -2,4 +2,6 @@
 
 
 ### Para mayor información 
-me pueden escribir aca  [Escriba aquí](Contac)
+me pueden escribir aca 
+
+[Por favor escribir aca](Contact)
